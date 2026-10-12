@@ -1,4 +1,5 @@
 <h1 style="text-align: left;"><strong>What is ModernTabs?</strong></h1>
+<p>This Wiki is current under construction! Please have patience.ly</p>
 <p>It is a library mod that adds a <strong>cross-platform</strong>&nbsp;solution for <strong>customizing any creative tab</strong> even further than what is currently possible on both NeoForge and Fabric.<br>Currently implemented features:</p>
 <ul>
 <li>individual tab <strong>sections</strong> with a configurable banner &amp; overlay</li>
