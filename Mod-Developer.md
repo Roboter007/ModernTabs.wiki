@@ -1,6 +1,6 @@
 # Setup
 
-You have to define this in your **build.gradle** file:
+In your **build.gradle** file:
 
 ```gradle
 repositories {
