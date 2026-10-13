@@ -34,7 +34,7 @@ Then you can define this in your **gradle.properties** file:
 moderntabs_version=v1.6.2
 ```
 
-## What you need to do in order to correctly customize creative tabs with your mod:
+# Creating and applying a tab design
 
 ```java
 // The TabIconBackground class combines any possible state of the tab icon background
