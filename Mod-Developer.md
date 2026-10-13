@@ -1,8 +1,4 @@
----
-
 # For Mod Developers
-
----
 
 How to use ModernTabs in your own mod (Setup):
 
