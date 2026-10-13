@@ -1,7 +1,5 @@
 # Setup
 
-How to use ModernTabs in your own mod (Setup):
-
 You have to define this in your **build.gradle** file:
 
 ```gradle
