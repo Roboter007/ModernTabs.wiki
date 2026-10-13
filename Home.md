@@ -1,8 +1,4 @@
----
-
 # What is ModernTabs?
-
----
 
 It is a library mod that adds a **cross-platform** solution for **customizing any creative tab** even further than what is currently possible on both NeoForge and Fabric.  
 Currently implemented features:
