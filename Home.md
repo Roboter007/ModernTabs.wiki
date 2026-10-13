@@ -19,11 +19,7 @@ Currently implemented features:
 
 The creative tab banners are inspired by the [Create Aeronautics/Simulated](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics) mod and ModernTabs therefore includes little snippets of its code.
 
----
-
 # Showcase - Example Creative Tab
-
----
 
 **This is just one example of many options**
 
@@ -31,5 +27,3 @@ The creative tab banners are inspired by the [Create Aeronautics/Simulated](http
 
 This example creative tab is only enabled in the development enviroment and therefore exists for showcase only.   
 That also means that it won't show up in a regular modpack.
-
----
