@@ -6,6 +6,10 @@ Example **JSON** file:
 ```json
 {
   "priority": 0,
+  "sectionToggle": {
+    "defaultState": "expanded",
+    "orientation": "right"
+  },
   "title": {
     "text": { "translate": "itemGroup.examplemod.basics" },
     "color": "#FFFFFF",
@@ -27,11 +31,13 @@ Example **JSON** file:
 | Field | Type | Default | Notes |
 | --- | --- | --- | --- |
 | `priority` | positive int | 0 (optional) | Lower values are drawn first (higher up in the tab). |
+| `sectionToggle.defaultState` | TabButtonState | expanded (optional) | Defines the default state of the section - possible options are: expanded or collapsed |
+| `sectionToggle.orientation` | ElementOrientation | right (optional) | Defines if the toggle button that shows the state of the section gets placed left, centered or right on the banner |
 | `title.text` | Component | no default (required) | Any normal text/translatable component. |
 | `title.color` | any html color code: "#RRGGBB" / "#AARRGGBB" | #FFFFFFFF (optional) | Primary text fill color. |
 | `title.secondary_color` | any html color code: "#RRGGBB" / "#AARRGGBB" | 20% darker than title.color (optional) | Outline/"aura" color. |
 | `title.background` | any html color code: "#RRGGBB" / "#AARRGGBB" | #AA000000 (optional) | Background color of the pill behind the text. |
-| `title.orientation` | TextOrientation | left (optional) | Defines if the text gets placed left, centered or right on the banner |
+| `title.orientation` | ElementOrientation | left (optional) | Defines if the text gets placed left, centered or right on the banner |
 | `banner.sprite` | sprite ID as a string | moderntabs:colored_banner or moderntabs:missing_banner (optional if a color is defined` | A texture under textures/gui/sprites/, 162×18 px per animation frame. If a color is defined the default is: "moderntabs:colored_banner" and if the color is not defined "moderntabs:missing_banner" |
 | `banner.color` | any html color code: "#RRGGBB" / "#AARRGGBB" | #FFFFFFFF (optional) | Defines a color that the rendered sprite should be rendered in |
 | `banner.animation_mode` | BannerAnimationMode | not_animated (optional) | Defines how the banner animation gets treated. Possible inputs are: not_animated, play_on_hover, play_continuously |
