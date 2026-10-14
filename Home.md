@@ -17,7 +17,7 @@ Currently implemented features:
 - Support for custom **element orientations** (left, centered, right) for some tab elements
 - **KubeJs** support since v1.5.0
 
-The creative tab banners are inspired by the [Create Aeronautics/Simulated](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics) mod and ModernTabs therefore includes little snippets of its code.
+The creative tab banners are inspired by the [Create Aeronautics/Simulated](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics) mod and ModernTabs therefore based on its original code.
 
 # Showcase - Example Creative Tab
 
