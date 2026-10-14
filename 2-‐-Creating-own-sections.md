@@ -1,3 +1,10 @@
+# What is a section?
+
+A section in ModernTabs is just a sub part of the tab. These sections also have a banner assigned to them, so they can be located easier. 
+By defining a section you can for instance split your items in different categories.
+
+# How to create a section?
+
 In order for the creative tab sections to work properly, you need to create one **JSON** file for each creative tab section you want to have.  
 These json files have to be in the location: **assets/mymod/moderntabs/sections/example_section.json** and the defined section in your code has to match one json file in this location.
 
