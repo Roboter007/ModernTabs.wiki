@@ -1,3 +1,4 @@
+# How to use the existing color presets?
 These are just some color presets that can be directly used in the code as a replacement for `new SimpleColor("yourHtmlColorCode")`.
 But, currently they can't be used for the configuration of text/banner color in the resource pack for sections.
 **The usage of ColorPresets is the same in Java and KubeJs:**
@@ -6,6 +7,7 @@ But, currently they can't be used for the configuration of text/banner color in 
 ColorPresets.RED
 ```
 
+# Existing color presets
 | Preview | Presets | Html Color Code |
 |:---:|:---:|:---:|
 | ![F0F8FF](https://dummyimage.com/24x16/F0F8FF/F0F8FF.png) | `ALICE_BLUE` | `#F0F8FF` |
